@@ -1,6 +1,11 @@
 
 
 \# Personal Wealth \& Expense Analytics Platform
+# Personal Wealth & Expense Analytics Platform
+
+**Live Dashboard:** [Open the Interactive Dashboard](https://personal-wealth-expense-analytics-kijmjsgdgjwzcaau6qcahe.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/arvinram89-coder/Personal-Wealth-Expense-Analytics)
 
 
 
